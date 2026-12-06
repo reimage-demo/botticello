@@ -44,14 +44,3 @@ html body .mn-header .mn-trigger {position:static;display:flex!important;flex-di
 @media(min-width:900.001px){.mn-header .mn-trigger,.mn-fallback {display:none!important}}
 
 @media(max-width:900px){body.link-landing {flex-direction:column}.mn-fallback {width:100%;align-self:stretch;flex:none}}
-
-/* Desktop navigation hover follows RentMeCT's text-color treatment. */
-@media (min-width: 901px) and (hover: hover) and (pointer: fine) {
-  :is(header .navlinks > a):hover:not(:focus-visible) {
-    color: #595959 !important;
-    background: transparent !important;
-    text-decoration: none !important;
-    border-color: transparent !important;
-    box-shadow: none !important;
-  }
-}
